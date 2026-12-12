@@ -1,0 +1,7 @@
+{
+  "src/api/candlestick-series-api.ts": {
+    "no-unused-vars": {
+      "count": 1
+    }
+  }
+}
